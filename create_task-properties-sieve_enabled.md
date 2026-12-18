@@ -1,0 +1,15 @@
+# sieve_enabled Schema
+
+```txt
+http://schema.nethserver.org/imapsync/create_task.json#/properties/sieve_enabled
+```
+
+Run user's Sieve filter
+
+| Abstract            | Extensible | Status         | Identifiable            | Custom Properties | Additional Properties | Access Restrictions | Defined In                                                             |
+| :------------------ | :--------- | :------------- | :---------------------- | :---------------- | :-------------------- | :------------------ | :--------------------------------------------------------------------- |
+| Can be instantiated | No         | Unknown status | Unknown identifiability | Forbidden         | Allowed               | none                | [create_task.json\*](imapsync/create_task.json "open original schema") |
+
+## sieve_enabled Type
+
+`boolean`
